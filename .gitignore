@@ -33,3 +33,6 @@ google-services.json
 *.hprof
 # Local PHP database credentials
 backend/db_connect.php
+
+# Local submission evidence screenshots
+Submission_Evidence/
