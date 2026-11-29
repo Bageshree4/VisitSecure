@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvVisitorQRBack"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:text="← Back"
+            android:textColor="#12346A"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My QR Passes"
+            android:textColor="#12346A"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvVisitorQRTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Approved Passes: 0"
+            android:textColor="#667085"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Empty State -->
+        <TextView
+            android:id="@+id/tvVisitorQREmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No approved QR passes available."
+            android:textColor="#667085"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="24dp"
+            android:visibility="gone"/>
+
+        <!-- Pass Container -->
+        <LinearLayout
+            android:id="@+id/llVisitorQRPasses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+
+</ScrollView>

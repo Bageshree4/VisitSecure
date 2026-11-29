@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMART VISITOR MANAGEMENT"
+        android:textColor="#2563EB"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.12" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VisitSecure"
+        android:textColor="#12346A"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to VisitSecure"
+        android:textColor="#26364B"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp" />
+
+
+
+    <Button
+        android:id="@+id/btnVisitorLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Visitor Login"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#155EEF"
+        android:layout_marginTop="36dp" />
+
+    <Button
+        android:id="@+id/btnVisitorRegister"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Create Visitor Account"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        android:textColor="#155EEF"
+        android:backgroundTint="#EAF1FF"
+        android:layout_marginTop="14dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Secure entry. Trusted visits. Better management."
+        android:textColor="#98A2B3"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="40dp" />
+
+</LinearLayout>
